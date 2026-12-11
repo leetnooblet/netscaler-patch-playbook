@@ -2,8 +2,6 @@
 
 **Defensive inventory, upgrade, and verification runbook for CTX697390 + CTX697402 (MS-ISAC Advisory 2026-154). No exploit code, no payloads, no invented IOCs.**
 
-> Local draft for review — not published.
-
 ## Read this first: this is not a PDQ job
 
 NetScaler ADC / Gateway / SVM / Console is an appliance (or virtual appliance), not a Windows endpoint. **PDQ Deploy/Inventory does not patch it directly.** Don't push a package at it and expect a firmware upgrade.
